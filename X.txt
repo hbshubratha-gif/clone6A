@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 this is the original file
 this change is made in remote repository.
+=======
+this is the original filethis change is made in local repository.
+>>>>>>> 37f8b40 (local repository changes)
